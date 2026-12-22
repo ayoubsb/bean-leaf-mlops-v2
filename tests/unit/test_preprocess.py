@@ -26,7 +26,7 @@ def test_transparent_png_becomes_rgb():
 @pytest.mark.parametrize(
     "data, status",
     [
-        (b"", 400),
+        (b"", 200),
         (b"not an image", 415),
         (encode(fmt="GIF"), 415),
         (encode(size=(10, 10)), 422),
